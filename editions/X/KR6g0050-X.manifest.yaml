@@ -1,0 +1,162 @@
+canonical_identifier: bkk:krp/KR6g0050/X/v1
+canonical_location: https://kanripo.org/bkk/KR6g0050/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 遺教經論記
+  identifiers:
+    krp: KR6g0050
+    cbeta: X53n0846
+    cbeta_old_id: X53n0846
+    authorityid: CA0003749
+    json_key: X0846
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X53/X53n0846.xml
+    old_id: X53n0846
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6g0050_000-X.yaml, hash: 'sha256:fce78c85b8df91e3571b30e5d956fe09878c693002cec7a53fff463f0b188cd0'}
+  - {seq: 1, filename: KR6g0050_001-X.yaml, hash: 'sha256:9da6f34d8952ad6142d3be0003c6b298315587513c4dd8ca8531d37ca0c9fe53'}
+  - {seq: 2, filename: KR6g0050_002-X.yaml, hash: 'sha256:865c7c9b6000933be97060725cbe44fc028861633793b08b1faed99fee8ca53b'}
+  - {seq: 3, filename: KR6g0050_003-X.yaml, hash: 'sha256:2ae65c27d7630e367ae04955314787b9cad877783792b9edb1b2cea2fb7e9b59'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6g0050_000-X.markers.yaml, hash: 'sha256:8ed4b78748418a49bec63dee6a416ce16e71d32e2745fb74cb8718405a88cfdb'}
+  - {seq: 1, role: markers, filename: assets/KR6g0050_001-X.markers.yaml, hash: 'sha256:e2670187a3e424b444994a5e4945116a538e5918e66d713ce916f54170ae2b2e'}
+  - {seq: 2, role: markers, filename: assets/KR6g0050_002-X.markers.yaml, hash: 'sha256:805a6e3ab8177edb1101fc3023d8d3346f7b1f8000b3e81919908e53efb76a01'}
+  - {seq: 3, role: markers, filename: assets/KR6g0050_003-X.markers.yaml, hash: 'sha256:918f3a9ca76b19832f09a931dbdbde70d5dc5e581cae9749f4aab815e431f282'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6g0050_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16671
+  label: 遺教經論記卷第一并敘
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0050_X_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0050_X_001-mulu-2
+    span:
+    - body
+    - 263
+    - 263
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0050_X_001-mulu-3
+    span:
+    - body
+    - 6889
+    - 6889
+  label: 初分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0050_X_001-mulu-4
+    span:
+    - body
+    - 9953
+    - 9953
+  label: 二修習世間功德分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6g0050_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 18574
+  label: 遺教經論記卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6g0050_X_002-mulu-1
+    span:
+    - body
+    - 15927
+    - 15927
+  label: 三修習出世間大人功德分
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0050_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 14998
+  label: 遺教經論記卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0050_X_003-mulu-1
+    span:
+    - body
+    - 6988
+    - 6988
+  label: 四顯示畢竟甚深功德分
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0050_X_003-mulu-2
+    span:
+    - body
+    - 8400
+    - 8400
+  label: 五顯示入證決定分
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0050_X_003-mulu-3
+    span:
+    - body
+    - 11013
+    - 11013
+  label: 六分別未入上上證為斷疑分
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0050_X_003-mulu-4
+    span:
+    - body
+    - 13476
+    - 13476
+  label: 七離種種自性清淨無我分
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0050_X_003-mulu-5
+    span:
+    - body
+    - 14534
+    - 14534
+  label: No. 846-A
+  type: mulu
+  level: 1
+hash: sha256:2577b65f3f819ed356bbc9caf9fa7abc3507cefc102639da5b57b2c9036f7131
